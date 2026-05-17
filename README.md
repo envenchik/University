@@ -1,2 +1,2 @@
 # University
-My labs and courseworks from the university
+Labs and courseworks
